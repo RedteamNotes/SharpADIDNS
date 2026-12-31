@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 RedteamNotes
+// Copyright (c) 2027 RedteamNotes
 // SharpADIDNS - A C# CLI tool for reading and modifying AD-Integrated DNS records over LDAP.
 
 using System;
