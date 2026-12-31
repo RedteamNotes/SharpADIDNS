@@ -50,7 +50,7 @@
 
 需要 .NET Framework 4.x。从 Developer Command Prompt 或直接指向 `csc.exe`：
 
-```
+```zsh
 csc /optimize+ /r:System.DirectoryServices.dll /out:SharpADIDNS.exe SharpADIDNS.cs
 ```
 
