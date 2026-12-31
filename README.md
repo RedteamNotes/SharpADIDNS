@@ -20,7 +20,7 @@ Operationally focused for real redteaming use: first-class Sliver <code>execute-
 </p>
 
 <p>
-Implemented with <code>System.DirectoryServices</code>, targeting .NET Framework 4.x and producing a compact standalone <code>.exe</code>. Intended for authorized redteaming, penetration testing, and lab environments..
+Implemented with <code>System.DirectoryServices</code>, targeting .NET Framework 4.x and producing a compact standalone <code>.exe</code>. Intended for authorized redteaming, penetration testing, and lab environments.
 </p>
 
 <br clear="right">
