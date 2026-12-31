@@ -10,7 +10,7 @@ internal sealed class TestRunner
 
     public static int Main(string[] args)
     {
-        Console.WriteLine("SharpADIDNS unit tests");
+        Console.WriteLine("SharpADIDNS Unit Tests");
         Console.WriteLine();
 
         Run("Bin LE round-trip",                    TestBinLeRoundTrip);
